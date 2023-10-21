@@ -17,7 +17,7 @@ The method `findById` returns Optional value. In this case, you may to manage it
 1. Check by `isEmpty` with if-else statements.
 
        @GetMapping("/{id}")
-    public ResponseEntity<Interview> getById(@Valid @PathVariable int id) {
+       public ResponseEntity<Interview> getById(@Valid @PathVariable int id) {
         var interview = interviewService.findById(id);
         if (interview.isEmpty()) {
             return ResponseEntity.notFound().build();
