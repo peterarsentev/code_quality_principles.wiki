@@ -16,7 +16,7 @@ The method `findById` returns Optional value. In this case, you may to manage it
 
 1. Check by `isEmpty` with if-else statements.
 
-    @GetMapping("/{id}")
+       @GetMapping("/{id}")
     public ResponseEntity<Interview> getById(@Valid @PathVariable int id) {
         var interview = interviewService.findById(id);
         if (interview.isEmpty()) {
@@ -73,7 +73,6 @@ I would like to point anti-patterns.
 
 1. Don't use ternary statements.
 
-    //wrong
     @PutMapping("/")
     public ResponseEntity<Interview> update(@Valid @RequestBody Interview interview) {
         return new ResponseEntity<Interview>(interview,
