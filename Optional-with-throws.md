@@ -12,7 +12,7 @@ Let's take this code.
     }
 ```
 
-I sure you have the same code in your projects too. You need to find somethings in DB, but it doesn't exit any more. 
+I sure you have the same code in your projects too. You need to find somethings in DB, but it doesn't exist any more. 
 
 The method `findById` returns Optional value. In this case, you may to manage it few ways:
 
